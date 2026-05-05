@@ -7,10 +7,6 @@ This fork keeps the Colab notebook tools visible to Codex clients that do not re
 refresh dynamic MCP tool lists after connection, and it adds a stable wrapper layer for
 the most useful notebook actions.
 
-Suggested repository name for publishing this fork:
-
-- `codex-colab-mcp`
-
 ## Why this fork exists
 
 The upstream Colab MCP server relies on dynamic `tools/list_changed` refresh after
